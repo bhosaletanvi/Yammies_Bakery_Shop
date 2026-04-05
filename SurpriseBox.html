@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise Box</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <style>
+         *{
+        margin: 0px;
+        padding: 0px;
+        font-family: 'Baloo 2', cursive;
+
+      }
+        #logo{
+            width: 100px;
+            height:80px;
+            border-radius: 50%;
+        }
+     
+        .navbar{
+          
+            background-color: rgb(200, 129, 138);
+            font-size: 20px;
+            font-family: 'Baloo 2', cursive;
+        }
+        .searchbtn{
+          background-color: #efd0e9;
+        }
+          .nav-link:hover{
+          text-decoration: none;
+          color:rgb(250, 219, 226);
+        }
+        .searchbtn:hover{
+            background-color: rgb(249, 225, 229);
+
+        }
+        .navbar-nav{
+          display: flex;
+          gap: 10px;
+        }
+        .nav-link{
+          text-decoration: none;
+          color:rgb(251, 241, 243);
+        }
+
+        .footer-content{
+    font-weight:500;
+    font-size: 18px;
+  }
+  .footer-list{
+    list-style-type: none;
+  }
+  hr{
+background-color: rgb(248, 248, 248);  
+}
+
+footer{
+  text-align: center;
+  background-color: rgb(216, 147, 156);
+  
+
+}
+
+.card-img-top{
+    width: 350px;
+    height: 240px;
+    padding: 10px;
+    border-radius: 10%;
+}
+.card{
+    margin: 10px;
+    display:flex;
+    border-radius: 5%;
+    align-items: center;
+    border: 2px solid rgb(132, 47, 132);
+}
+.typebtn{
+    text-decoration: none;
+    color: brown;
+}
+.typebtn:hover{
+    text-decoration: none;
+    color: purple;
+}
+.placeOrder{
+    background-color: rgb(187, 78, 96);
+}
+.placeOrder:hover{
+    background-color: rgb(179, 57, 130);
+}
+.modal-title{
+    color: brown;
+}
+.modal-content{
+    background-color: rgb(240, 220, 220);
+}
+.modal-header{
+     background-color: rgb(212, 160, 160);
+}
+.confirmbtn{
+    background-color: rgb(113, 8, 8);
+}
+.confirmbtn:hover{
+    background-color: rgb(149, 55, 55);
+
+}
+
+    </style>
+</head>
+<body>
+     <header>
+      <nav class="navbar navbar-expand-md ">
+  <a class="navbar-brand" href="#"><img src="img/logo.png" id="logo" alt=""></a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto ">
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html">Home </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="cakes.html">Cakes</a>
+      </li>
+      <li class="nav-item ">
+                <a class="nav-link" href="#">pastry</a>
+
+        
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " href="donuts.html">Donuts</a>
+      </li>
+        <li class="nav-item">
+        <a class="nav-link " href="cheesecake.html">cheesecakes</a>
+      </li>
+        <li class="nav-item">
+        <a class="nav-link " href="#">Surprise Box</a>
+      </li>
+        <li class="nav-item">
+        <a class="nav-link " href="cookies.html">Cookies</a>
+
+      </li>
+    <form class="form-inline my-2 my-lg-0">
+      <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn searchbtn my-2 my-sm-0" type="submit">Search</button>
+    </form>
+  </div>
+         </li>
+        <li class="nav-item">
+        <a class="nav-link "><i class="fa-solid fa-user"></i></a>
+      </li>
+        </ul>
+
+
+
+    </header>
+    <main>
+<div class="row">
+  
+     <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/6donuts.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">6 donut Punch </h5>
+   <p>400/-</p>
+    <button type="button" class="btn  placeOrder  btn-primary" data-toggle="modal" data-target="#donutscombo">customize me </button>
+    
+<!-- Modal -->
+<div class="modal fade" id="donutscombo" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title text-center" id="staticBackdropLabel">6 donuts combo</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form action="">
+            <h5>select flavors</h5>
+              <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">chocolate</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">japanese donuts</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Nutella filled</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">healthy peanut butter</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">OG glazed Donuts</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">triple chocolate</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">strawberry</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">oreo</label>
+  </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button type="button" class="btn  confirmbtn btn-primary">confirm</button>
+      </div>
+    </div>
+  </div>
+</div>
+     
+  </div>
+</div>
+     </div>
+      <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/bakeryhamper.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">Creme & Crumb Delight</h5>
+    <p>450rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#Crème_Crumb_Delight">customize me </button>
+    <div class="modal fade" id="Crème_Crumb_Delight" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title text-center" id="staticBackdropLabel">Crème_Crumb_Delight</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+         <form action="">
+            <h5>select flavors</h5>
+
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1" >
+        <label class="form-check-label" for="gridRadios1">white chocolate</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios2" >
+        <label class="form-check-label" for="gridRadios2">strawberry</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios3">
+        <label class="form-check-label" for="gridRadios3">
+Belgian chocolate
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios4">
+        <label class="form-check-label" for="gridRadios4">Butterscotch & venilla</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios5">
+        <label class="form-check-label" for="gridRadios5">Fruity pie</label>
+      </div>
+       </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button type="button" class="btn  confirmbtn btn-primary">confirm</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+      </div>
+       <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/birthday1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">brithday special(half KG)</h5>
+    <p>700rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#brithday_special">customize me </button>
+    <div class="modal fade" id="brithday_special" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title text-center" id="staticBackdropLabel">brithday special</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form action="">
+            <h5>select flavors</h5>
+
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1" >
+        <label class="form-check-label" for="gridRadios1">
+Ferrero Rocher
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios2" >
+        <label class="form-check-label" for="gridRadios2">
+Chocolate Fudge
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios3">
+        <label class="form-check-label" for="gridRadios3">
+Belgian chocolate
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios4">
+        <label class="form-check-label" for="gridRadios4">
+Butterscotch
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios5">
+        <label class="form-check-label" for="gridRadios5">
+Red Velvet
+        </label>
+      </div>
+       </form>
+    </div>
+ 
+       
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button type="button" class="btn  confirmbtn btn-primary">confirm</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+       </div>
+        
+         
+    </div>
+
+<div class="row">
+  
+     <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+              <img src="img/Surprise box/birthday2.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Bento celebration </h5>
+                  <p>450rs/-</p>
+                  <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#Bento_Celebration">customize me </button> 
+                <!-- modal -->
+                <div class="modal fade" id="Bento_Celebration" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">Bento celebration</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                        </button>
+                  </div>
+                     <div class="modal-body">
+                      <form action="">
+        <h5>select flavors</h5>
+                    
+        <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1" >
+        <label class="form-check-label" for="gridRadios1">
+Ferrero Rocher
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios2" >
+        <label class="form-check-label" for="gridRadios2">
+Chocolate Fudge
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios3">
+        <label class="form-check-label" for="gridRadios3">
+Belgian chocolate
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios4">
+        <label class="form-check-label" for="gridRadios4">
+Butterscotch
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios5">
+        <label class="form-check-label" for="gridRadios5">
+Red Velvet
+        </label>
+      </div>
+                      </form>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                      <button type="button" class="btn btn-primary confirmbtn">confirm </button>
+                    </div>
+             </div>
+                </div>
+            </div>
+             </div>
+          </div>
+     </div>
+
+
+
+
+
+
+      <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/browniebig.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">Mawa Cake combo</h5>
+    <p>670rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#MawaCakes">Customize Me</button>
+
+    <div class="modal fade" id="MawaCakes" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Mawa Cake combo</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+         OG Mawa cake(1N) <br>
+         Vanilla spong cake (1N) <br>
+         chocolate brownies(2N) <br>
+         chocolate cookies(200gm) <br>
+         Vanilla cookies(200gm) <br>
+        
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+      </div>
+       <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/browniehamper.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">brownie Hamper </h5>
+    <p>450rs/-</p>
+ <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#brownieBIG">Customize Me</button>
+
+    <div class="modal fade" id="brownieBIG" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+      <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">premium brownie hamper</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+         chocolate brownies <br>
+         Hazelnut brownies  <br>
+         Nutella brownies <br>
+         
+        
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+       </div>
+        
+         
+    </div>    
+
+    <div class="row">
+  
+     <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/browniehampersmall.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">small brownie hamper </h5>
+   <p>190rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#smallbrownies">Customize Me </button> 
+
+     <div class="modal fade" id="smallbrownies" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                      <div class="modal-header">
+                      <h5 class="modal-title" id="exampleModalLabel">premium brownie hamper</h5>
+                      <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                      </button>
+                      </div>
+                        <div class="modal-body">
+                        chocolate brownie(2N) <br>
+                        Hazelnut brownies (2N) <br>
+
+                        </div>
+                      <div class="modal-footer">
+                         <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                         <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+                      </div>
+                  </div>
+                </div>
+      </div>
+  </div>
+</div>
+     </div>
+      <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/brownismall.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">Mix cookies hamper</h5>
+    <p>380rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#cookiesHamper">Customize Me </button>
+
+    <div class="modal fade" id="cookiesHamper" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                      <div class="modal-header">
+                      <h5 class="modal-title" id="exampleModalLabel">Mix cookies hamper</h5>
+                      <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                      </button>
+                      </div>
+                        <div class="modal-body">
+                        tutti fruti cookies(200gm) <br>
+                        Belgian chocolate cookies (200gm) <br>
+                        chai cookies (200gm) <br>
+                        venilla chocolate cookies (200gm) <br>
+                         mawa cake (small) <br>
+                        </div>
+                      <div class="modal-footer">
+                         <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                         <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+                      </div>
+                  </div>
+                </div>
+      </div>
+  </div>
+</div>
+      </div>
+       <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/chocolateBirthday.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">Belgian chocolate birthday bomb  </h5>
+    <p>550rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#Belgianbomb">Customize Me </button>
+
+    <div class="modal fade" id="Belgianbomb" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                      <div class="modal-header">
+                      <h5 class="modal-title" id="exampleModalLabel">Mix cookies hamper</h5>
+                      <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                      </button>
+                      </div>
+                        <div class="modal-body">
+                        OG Belgian chocolate cake(500gm) <br>
+                        any 5 cupcakes <br>
+                        
+                        </div>
+                      <div class="modal-footer">
+                         <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                         <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+                      </div>
+                  </div>
+                </div>
+      </div>
+  </div>
+</div>
+</div>
+        
+         
+    </div>
+
+<div class="row">
+  
+      <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+            <img src="img/Surprise box/cookiesHamper2.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">premium cookies bouquet </h5>
+              <p>320rs/-</p>
+              <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#cookiesbouquet">Customize Me</button>
+              
+              <div class="modal fade" id="cookiesbouquet" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                  <div class="modal-content">
+                  <div class="modal-header">
+                   <h5 class="modal-title" id="exampleModalLabel">premium cookies bouquet</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                     chocolate cookies <br>
+                     Hazelnut cookies  <br>
+                     Nutella cookies <br>
+                     jimjam cookies <br>
+
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>  
+          </div>  
+      </div>    
+            <div class="col-md-4 cakeType">
+                <div class="card" style="width: 400px;">
+                  <img src="img/Surprise box/bigcheesecakecombo.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title"> party cheesecake combo</h5>
+                    <p>720rs/-</p>
+              <button type="button" class="btn  placeOrder  btn-primary" data-toggle="modal" data-target="#cheeseCakeCombo">customize me </button>
+    
+<!-- Modal -->
+      <div class="modal fade" id="cheeseCakeCombo" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title text-center" id="staticBackdropLabel">7 cheesecake combo</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form action="">
+            <h5>select flavors</h5>
+              <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Og blueberry</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">japanese cheesecake</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Nutella cheesecake</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">lotus biscoff</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">rose cheesecake</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">nre kunafa</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">ferrero rocher</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">chrunchy Oreo</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">triple chocolate</label>
+  </div>
+   <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">sour lemon</label>
+  </div>
+  
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button type="button" class="btn  confirmbtn btn-primary">confirm</button>
+      </div>
+    </div>
+  </div>
+      </div>    
+              </div>
+                </div>
+            </div>
+          <div class="col-md-4 cakeType">
+            <div class="card" style="width: 400px;">
+                <img src="img/Surprise box/chocolatedonuts.jpeg" class="card-img-top" alt="...">
+                <div class="card-body">
+                   <h5 class="card-title">rich chocolate donuts </h5>
+                   <p>320rs/-</p>
+                   <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#chocolatedonuts">Customize Me</button>
+              
+              <div class="modal fade" id="chocolatedonuts" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                  <div class="modal-content">
+                  <div class="modal-header">
+                   <h5 class="modal-title" id="exampleModalLabel">rich chocolate donuts</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    2 chocolate donuts <br>
+                    2 Hazelnut coco donuts  <br>
+                    2 Nutella filled donuts <br>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+            </div>
+         </div>
+        
+         
+</div>
+    <div class="row">
+  
+     <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/diwaliHamperbig.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">big celebration </h5>
+   <p>760rs/-</p>
+     <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#bigcelebration">Customize Me</button>
+              
+              <div class="modal fade" id="bigcelebration" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                  <div class="modal-content">
+                  <div class="modal-header">
+                   <h5 class="modal-title" id="exampleModalLabel">Big celebration</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    2 chocolate spong cakes <br>
+                    butter cookies ( 200gm)  <br>
+                    jeera kaju cookies(200gm) <br>
+                    sugar coconuts cookies(200gm) <br>
+                    Nutella filled cookies(200gm) <br>
+                    1 OG mawa cake <br>
+                    3 Belgian chocolate cupcakes<br>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+  </div>
+</div>
+     </div>
+      <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/smallcheesecakecombo.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">small cheesecake combo</h5>
+    <p>290rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#cheeseCakeCombo">customize me </button>
+  </div>
+</div>
+      </div>
+       <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/cupcakes.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">6 cupcakes combo </h5>
+    <p>70rs/-</p>
+<button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#cupcakes">customize me </button>
+      <div class="modal fade" id="cupcakes" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title text-center" id="staticBackdropLabel">cupcakes</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form action="">
+            <h5>select flavors</h5>
+
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1" >
+        <label class="form-check-label" for="gridRadios1">strawberry punch</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios2" >
+        <label class="form-check-label" for="gridRadios2">classic Chocolate </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios3">
+        <label class="form-check-label" for="gridRadios3">white chocolate</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios4">
+        <label class="form-check-label" for="gridRadios4">Butterscotch</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios5">
+        <label class="form-check-label" for="gridRadios5">Pineapple</label>
+      </div>
+       </form>
+    </div>
+ 
+       
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                <button type="button" class="btn  confirmbtn btn-primary">confirm</button>
+      </div>
+    </div>
+      </div>
+      </div>
+</div>
+       </div>
+        
+         
+    </div>
+
+     <div class="row">
+  
+     <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/eidhampersmall.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">premium cookies hamper </h5>
+   <p>690rs/-</p>
+<button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#premiumCookies">Customize Me</button>
+              
+              <div class="modal fade" id="premiumCookies" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                  <div class="modal-content">
+                  <div class="modal-header">
+                   <h5 class="modal-title" id="exampleModalLabel">premium Cookies</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    butter cookies ( 400gm)  <br>
+                    jeera kaju cookies(300gm) <br>
+                    sugar coconuts cookies(300gm) <br>
+                    Nutella filled cookies(200gm) <br>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+                  </div>
+                </div>
+              </div>
+              </div>  
+            
+            </div>
+</div>
+     </div>
+      <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/mavacake.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">jumbo spong cake hamper</h5>
+    <p>420rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#jumbospongcake">Customize Me</button>
+              
+              <div class="modal fade" id="jumbospongcake" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                  <div class="modal-content">
+                  <div class="modal-header">
+                   <h5 class="modal-title" id="exampleModalLabel">jumbo spongcakes</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    1 OG mawa cake ( 500gm)  <br>
+                    1 venilla spong cake (500gm)<br>
+                    
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary confirmbtn">confirm</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+  </div>
+</div>
+      </div>
+       <div class="col-md-4 cakeType">
+         <div class="card" style="width: 400px;">
+  <img src="img/Surprise box/pestry_combo.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">6 mousse cakes bag </h5>
+    <p>390rs/-</p>
+<button type="button" class="btn  placeOrder btn-primary" data-toggle="modal" data-target="#moussecake">customize me </button>
+      <div class="modal fade" id="moussecake" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title text-center" id="staticBackdropLabel">7 cheesecake combo</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form action="">
+            <h5>select flavors</h5>
+              <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">chocolate </label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">peanut butter</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Nutella </label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">lotus biscoff</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">nee kunafa</label>
+  </div>
+ 
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">chrunchy Oreo</label>
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">triple chocolate</label>
+  </div>
+   <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">sour lemon</label>
+  </div>
+  
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button type="button" class="btn  confirmbtn btn-primary">confirm</button>
+      </div>
+    </div>
+  </div>
+      </div> 
+</div>
+</div>
+       </div>
+        
+         
+    </div>
+    </main>
+
+   <footer>
+       <div class="footer-content">
+          <h4>About us</h4>
+
+
+     Our cake shop is a place where sweetness meets creativity. We believe every celebration deserves a delicious touch, and that’s why we bake fresh, soft, and flavorful cakes with lots of love. From classic favorites to customized designer cakes, we craft each one using premium ingredients to ensure both taste and beauty. Whether it’s a birthday, wedding, anniversary, or just a sweet craving, our cakes are made to make your moments extra special. With a wide variety of flavors, cupcakes, and pastries, we are here to spread happiness in every bite. </div><hr>
+
+     
+<div class="footer-content">
+  <h3>Why yummies</h3>
+</div><hr>
+ <div class="footer-content"> 
+        <h3>our Specalities</h3>
+        <div class="row">
+          <div class="col-md-3">
+            <ul class="footer-list">
+              <li>Black Forest</li>
+              <li>Red Velvet</li>
+              <li>Vanilla Bean</li>
+              <li>Chocolate Fudge</li>
+              <li>Butterscotch Delight</li>
+              <li>Strawberry Shortcake</li>
+              <li>Mango Mousse</li>
+              <li>Pineapple Cream</li>
+              <li>Boston Cream Pie</li>
+              <li>Rasgulla Cream Cake</li>
+            </ul>
+          </div>
+            <div class="col-md-3">
+              <ul  class="footer-list">
+                <li>Diwali DryFruit</li>
+                <li>Christmas Plum</li>
+                <li>Valentine’s Heart</li>
+                <li>Holi Rainbow</li>
+                <li>Dates & Cardamom</li>
+                <li>Saffron Milk</li>
+                <li>Almond Crunch</li>
+                <li>Walnut Mocha</li>
+                <li>Gulab Jamun Cake</li>
+                <li>Dry Fruit Shahi</li>
+              </ul>
+
+          </div>
+            <div class="col-md-3">
+              <ul  class="footer-list">
+                <li>Hazelnut Praline</li>
+                <li>Kunafa Cake</li>
+                <li>Baklava Layer Cake</li>
+                <li>Triple Chocolate Mousse</li>
+                <li>Nutella Lava</li>
+                <li>Oreo Crunch</li>
+                <li>Ferrero Rocher</li>
+                <li>Belgian Dark Ganache</li>
+                <li>Matcha Cream</li>
+                <li>Chai Spice</li>
+              </ul>
+
+          </div>
+            <div class="col-md-3">
+
+              <ul  class="footer-list">
+                <li>Coffee Walnut Layer</li>
+                <li>Passionfruit Cream</li>
+                <li>Banana Caramel</li>
+                <li>Bento Box Cakes</li>
+                <li>Pull-Me-Up Cakes</li>
+                <li>Pinata Smash Cakes</li>
+                <li>Unicorn Rainbow</li>
+                <li>Drip Cake with Candy</li>
+                <li>Vintage Lambeth</li>
+                <li>tall cakes</li>
+               
+              </ul>
+
+          </div>
+          </div>
+      </div><hr>
+
+<div class="footer-content">
+  <h3>contact us</h3>
+</div>
+
+
+
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+</body>
+</html>

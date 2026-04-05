@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pestries</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <style>
+         *{
+        margin: 0px;
+        padding: 0px;
+        font-family: 'Baloo 2', cursive;
+
+      }
+        #logo{
+            width: 100px;
+            height:80px;
+            border-radius: 50%;
+        }
+     
+        .navbar{
+          
+            background-color: rgb(200, 129, 138);
+            font-size: 20px;
+            font-family: 'Baloo 2', cursive;
+        }
+        .searchbtn{
+          background-color: #efd0e9;
+        }
+          .nav-link:hover{
+          text-decoration: none;
+          color:rgb(250, 219, 226);
+        }
+        .searchbtn:hover{
+            background-color: rgb(249, 225, 229);
+
+        }
+        .navbar-nav{
+          display: flex;
+          gap: 10px;
+        }
+        .nav-link{
+          text-decoration: none;
+          color:rgb(251, 241, 243);
+        }
+
+        .footer-content{
+    font-weight:500;
+    font-size: 18px;
+  }
+  .footer-list{
+    list-style-type: none;
+  }
+  hr{
+background-color: rgb(248, 248, 248);  
+}
+
+footer{
+  text-align: center;
+  background-color: rgb(216, 147, 156);
+  
+
+}
+
+.card-img-top{
+    width: 240px;
+    height: 240px;
+    padding: 5px;
+    border-radius: 40%;
+}
+.card{
+    margin: 10px;
+    display:flex;
+    border-radius: 5%;
+    align-items: center;
+    border: 2px solid rgb(132, 47, 132);
+}
+.typebtn{
+    text-decoration: none;
+    color: brown;
+}
+.typebtn:hover{
+    text-decoration: none;
+    color: purple;
+}
+.placeOrder{
+    background-color: rgb(187, 78, 96);
+}
+
+    </style>
+</head>
+<body>
+     <header>
+      <nav class="navbar navbar-expand-md ">
+  <a class="navbar-brand" href="#"><img src="img/logo.png" id="logo" alt=""></a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto ">
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html">Home </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="cakes.html">Cakes</a>
+      </li>
+      <li class="nav-item ">
+                <a class="nav-link" href="pestries.html">pastry</a>
+
+        
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " href="donuts.html">Donuts</a>
+      </li>
+        <li class="nav-item">
+        <a class="nav-link " href="#">cheesecakes</a>
+      </li>
+        <li class="nav-item">
+        <a class="nav-link " href="SurpriseBox.html">Surprise Box</a>
+      </li>
+        <li class="nav-item">
+        <a class="nav-link " href="cookies.html">Cookies</a>
+
+      </li>
+    <form class="form-inline my-2 my-lg-0">
+      <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn searchbtn my-2 my-sm-0" type="submit">Search</button>
+    </form>
+  </div>
+         </li>
+        <li class="nav-item">
+        <a class="nav-link "><i class="fa-solid fa-user"></i></a>
+      </li>
+        </ul>
+
+
+
+    </header>
+    <main>
+<div class="row">
+    <div class="col-md-3 cakeType">
+         <div class="card">
+  <img src="img/cheesecake/biscoff.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">lotus biscoff </h5>
+    <p>170rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+
+  </div>
+</div>
+
+    </div>
+     <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/bleuberry.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">OG bleuberry </h5>
+   <p>120rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button> 
+  </div>
+</div>
+     </div>
+      <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/charemal.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">caremal Delight</h5>
+    <p>120rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+      </div>
+       <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/ferrero_rocher.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">ferrero rocher </h5>
+    <p>190rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+       </div>
+        
+         
+    </div>
+
+<div class="row">
+    <div class="col-md-3 cakeType">
+         <div class="card">
+  <img src="img/cheesecake/japanese.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+  <h5 class="card-title">Og japanese </h5>
+    <p>150rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+
+    </div>
+     <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/newyork.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+  <h5 class="card-title">special newyork</h5>
+    <p>180rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+     </div>
+      <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/nutella.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+<h5 class="card-title">choco nutella</h5>
+    <p>140rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+      </div>
+       <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/oreo.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">chrunchy Oreo</h5>
+    <p>130rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+       </div>
+        
+         
+    </div>    
+
+<div class="row">
+    <div class="col-md-3 cakeType">
+         <div class="card">
+  <img src="img/cheesecake/ricotta.png" class="card-img-top" alt="...">
+  <div class="card-body">
+  <h5 class="card-title">ricotta cheesecake </h5>
+    <p>150rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+
+    </div>
+     <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/triplechoco.png" class="card-img-top" alt="...">
+  <div class="card-body">
+  <h5 class="card-title">triple
+    chocolate</h5>
+    <p>180rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+     </div>
+      <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/lemon.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+<h5 class="card-title">sour lemon</h5>
+    <p>140rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+      </div>
+       <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/fruit.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">fruity delight</h5>
+    <p>130rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+       </div>
+        
+         
+    </div> 
+
+
+    <div class="row">
+    <div class="col-md-3 cakeType">
+         <div class="card">
+  <img src="img/cheesecake/pumpikn.png" class="card-img-top" alt="...">
+  <div class="card-body">
+ <h5 class="card-title">chreamy pumpikn </h5>
+    <p>100rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+
+    </div>
+     <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/srawberry.png" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">Og strawberry </h5>
+    <p>140rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+     </div>
+      <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/chocoStrwaberry.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <h5 class="card-title">choco strawberry</h5>
+    <p>80rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+      </div>
+       <div class="col-md-3 cakeType">
+         <div class="card" style="width: 18rem;">
+  <img src="img/cheesecake/berries.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+ <h5 class="card-title">Berry Bomb </h5>
+    <p>50rs/-</p>
+    <button type="button" class="btn  placeOrder btn-primary">Place Order</button>
+  </div>
+</div>
+       </div>
+        
+         
+    </div>
+   
+    </main>
+
+   <footer>
+       <div class="footer-content">
+          <h4>About us</h4>
+
+
+     Our cake shop is a place where sweetness meets creativity. We believe every celebration deserves a delicious touch, and that’s why we bake fresh, soft, and flavorful cakes with lots of love. From classic favorites to customized designer cakes, we craft each one using premium ingredients to ensure both taste and beauty. Whether it’s a birthday, wedding, anniversary, or just a sweet craving, our cakes are made to make your moments extra special. With a wide variety of flavors, cupcakes, and pastries, we are here to spread happiness in every bite. </div><hr>
+
+     
+<div class="footer-content">
+  <h3>Why yummies</h3>
+</div><hr>
+ <div class="footer-content"> 
+        <h3>our Specalities</h3>
+        <div class="row">
+          <div class="col-md-3">
+            <ul class="footer-list">
+              <li>Black Forest</li>
+              <li>Red Velvet</li>
+              <li>Vanilla Bean</li>
+              <li>Chocolate Fudge</li>
+              <li>Butterscotch Delight</li>
+              <li>Strawberry Shortcake</li>
+              <li>Mango Mousse</li>
+              <li>Pineapple Cream</li>
+              <li>Boston Cream Pie</li>
+              <li>Rasgulla Cream Cake</li>
+            </ul>
+          </div>
+            <div class="col-md-3">
+              <ul  class="footer-list">
+                <li>Diwali DryFruit</li>
+                <li>Christmas Plum</li>
+                <li>Valentine’s Heart</li>
+                <li>Holi Rainbow</li>
+                <li>Dates & Cardamom</li>
+                <li>Saffron Milk</li>
+                <li>Almond Crunch</li>
+                <li>Walnut Mocha</li>
+                <li>Gulab Jamun Cake</li>
+                <li>Dry Fruit Shahi</li>
+              </ul>
+
+          </div>
+            <div class="col-md-3">
+              <ul  class="footer-list">
+                <li>Hazelnut Praline</li>
+                <li>Kunafa Cake</li>
+                <li>Baklava Layer Cake</li>
+                <li>Triple Chocolate Mousse</li>
+                <li>Nutella Lava</li>
+                <li>Oreo Crunch</li>
+                <li>Ferrero Rocher</li>
+                <li>Belgian Dark Ganache</li>
+                <li>Matcha Cream</li>
+                <li>Chai Spice</li>
+              </ul>
+
+          </div>
+            <div class="col-md-3">
+
+              <ul  class="footer-list">
+                <li>Coffee Walnut Layer</li>
+                <li>Passionfruit Cream</li>
+                <li>Banana Caramel</li>
+                <li>Bento Box Cakes</li>
+                <li>Pull-Me-Up Cakes</li>
+                <li>Pinata Smash Cakes</li>
+                <li>Unicorn Rainbow</li>
+                <li>Drip Cake with Candy</li>
+                <li>Vintage Lambeth</li>
+                <li>tall cakes</li>
+               
+              </ul>
+
+          </div>
+          </div>
+      </div><hr>
+
+<div class="footer-content">
+  <h3>contact us</h3>
+</div>
+
+
+
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+</body>
+</html>
